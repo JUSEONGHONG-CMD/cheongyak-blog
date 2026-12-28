@@ -1,22 +1,22 @@
 {
   "getAPTLttotPblancDetail": {
-    "checked": "2026-12-25",
-    "rows": 80
+    "checked": "2026-12-28",
+    "rows": 78
   },
   "getOPTLttotPblancDetail": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-28",
     "rows": 264
   },
   "getPblPvtRentLttotPblancDetail": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-28",
     "rows": 52
   },
   "getRemndrLttotPblancDetail": {
-    "checked": "2026-12-25",
-    "rows": 67
+    "checked": "2026-12-28",
+    "rows": 61
   },
   "getUrbtyOfctlLttotPblancDetail": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-28",
     "rows": 11
   }
 }
